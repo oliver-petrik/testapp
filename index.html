@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦆</text></svg>">
+<title>Káčatko 2.0 — All-in-one platforma na jeden výnimočný večer</title>
+<meta name="description" content="Káčatko 2.0. Bez predplatného. Bez reklám. Bez konkurencie.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════
+     ⚙️  UPRAV TU — všetky reálne údaje sú v CONFIG dole
+         (hľadaj "const CONFIG" v <script> na konci súboru)
+     ══════════════════════════════════════════════════════ -->
+
+<header>
+  <nav class="wrap nav">
+    <a class="logo" href="#"><span class="mark">🦆</span> Káčatko<sup style="font-size:9px;opacity:.6">™</sup></a>
+    <div class="navlinks">
+      <a href="#features">Produkt</a>
+      <a href="#pricing">Cenník</a>
+      <a href="#status">Status</a>
+      <a href="#reviews">Referencie</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="spacer"></div>
+    <a class="nav-cta" href="#book">Rezervovať</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero wrap">
+  <div class="pill"><b>NOVÉ</b> Káčatko 2.0 je konečne vonku (po 3 rokoch v beta verzii)</div>
+  <h1>Jeden večer.<br><span class="grad">Nula konfigurácie.</span></h1>
+  <p class="sub">
+    Káčatko 2.0 je all-in-one platforma na strávenie výnimočného večera s presne jedným človekom.
+    Bez reklám, bez predplatného, bez skrytých poplatkov. Podporované 24/7 jedným veľmi motivovaným vývojárom.
+  </p>
+  <div class="cta">
+    <button class="btn btn-primary btn-lg" data-accept>Prijať pozvánku →</button>
+    <a class="btn btn-ghost btn-lg" href="#features">Zobraziť dokumentáciu</a>
+  </div>
+  <p class="microcopy">Bez kreditnej karty · <s>14-dňová skúšobná verzia</s> Doživotný prístup · Zrušíš kedykoľvek (ale prosím nie)</p>
+
+  <div class="mock">
+    <div class="mock-bar">
+      <i class="dot"></i><i class="dot"></i><i class="dot"></i>
+      <div class="mock-url">https://app.kacatko.sk/dashboard</div>
+    </div>
+    <div class="mock-body">
+      <div class="mcell">
+        <div class="k">Uptime vzťahu</div>
+        <div class="v">99,98 %</div>
+        <div class="d">↑ 0,4 % oproti minulému mesiacu</div>
+      </div>
+      <div class="mcell">
+        <div class="k">Nevyriešené tickety</div>
+        <div class="v">1</div>
+        <div class="d" style="color:var(--accent)">#001 — „chýbaš mi“</div>
+      </div>
+      <div class="mcell">
+        <div class="k">Engagement</div>
+        <div class="v">∞</div>
+        <div class="bars">
+          <i style="height:32%"></i><i style="height:48%"></i><i style="height:41%"></i>
+          <i style="height:66%"></i><i style="height:58%"></i><i style="height:79%"></i>
+          <i style="height:88%"></i><i style="height:100%"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="sec wrap" id="features">
+  <div class="sec-head">
+    <div class="eyebrow">Funkcie</div>
+    <h2>Všetko, čo potrebuješ na jeden dobrý večer</h2>
+    <p>Postavené na modernom stacku: dobrá nálada, pekné svetlo a absolútne žiadny plán B.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <div class="ico">🔒</div>
+      <h3>End-to-end šifrovanie</h3>
+      <p>Čokoľvek si v ten večer povieme, zostáva medzi nami. Zero-knowledge architektúra — natoľko dôsledná,
+         že miesto večere je zašifrované aj pred tebou. Dešifruje sa až na mieste.</p>
+    </div>
+    <div class="card">
+      <div class="ico">⚡</div>
+      <h3>Zero-config setup</h3>
+      <p>Netreba nič inštalovať, sťahovať ani vypĺňať. Stačí prísť. Onboarding trvá presne 0 sekúnd.</p>
+    </div>
+    <div class="card">
+      <div class="ico">💳</div>
+      <h3>Automatické platenie účtu</h3>
+      <p>Účet sa zaplatí sám. (Interne to rieši mikroslužba menom „Oliver“. Táto funkcia sa nedá vypnúť.)</p>
+    </div>
+    <div class="card">
+      <div class="ico">🤗</div>
+      <h3>Neobmedzené objatia</h3>
+      <p>Žiadny rate limit, žiadny fair-use policy. Škáluje horizontálne aj vertikálne podľa potreby.</p>
+    </div>
+    <div class="card">
+      <div class="ico">📡</div>
+      <h3>99,98 % uptime</h3>
+      <p>Tých 0,02 % je vyhradených na spanie. Pracujeme na tom. Roadmapa na Q4 s tým počíta.</p>
+    </div>
+    <div class="card">
+      <div class="ico">🌙</div>
+      <h3>Nočný režim</h3>
+      <p>Plne podporovaný a dôkladne otestovaný. Vysoký výkon, nízka latencia, žiadne pády pod záťažou.
+         Zapína sa automaticky, vypnúť sa nedá.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="sec wrap" id="pricing">
+  <div class="sec-head">
+    <div class="eyebrow">Cenník</div>
+    <h2>Transparentné ceny. Žiadne prekvapenia.</h2>
+    <p>Okrem jedného prekvapenia, ktoré je naplánované na koniec večera.</p>
+  </div>
+  <div class="prices">
+    <div class="plan">
+      <h3>Free</h3>
+      <div class="price"><b>0 €</b><span>/ navždy</span></div>
+      <p class="note">Pre ľudí, ktorí si len tak pozerajú a nič si neobjednajú.</p>
+      <ul>
+        <li>Prezeranie tejto stránky</li>
+        <li>Neobmedzené scrollovanie</li>
+        <li class="no">Skutočný večer</li>
+        <li class="no">Jedlo</li>
+        <li class="no">Moja spoločnosť</li>
+      </ul>
+      <button class="btn btn-ghost" disabled style="opacity:.5;cursor:not-allowed">Už používaš</button>
+    </div>
+
+    <div class="plan hot">
+      <div class="badge">Najobľúbenejší</div>
+      <h3>Pro</h3>
+      <div class="price"><b>0 €</b><span>/ jeden večer</span></div>
+      <p class="note">Pre ľudí, ktorí sa volajú <b data-fullname>[MENO]</b>. Limitovaná dostupnosť: 1 miesto.</p>
+      <ul>
+        <li>Celý večer, od začiatku do konca</li>
+        <li>Večera v cene (aj dezert)</li>
+        <li>Prioritná pozornosť</li>
+        <li>Neobmedzené objatia</li>
+        <li>Sex — zahrnutý v cene, bez limitu na počet requestov</li>
+        <li>Odvoz domov v cene</li>
+        <li>Prespanie v nedeľu — voliteľný doplnok, bez príplatku
+            <span style="color:var(--fg-3)">(vtedy sa odvoz presúva na pondelok)</span></li>
+      </ul>
+      <button class="btn btn-primary" data-accept>Prijať pozvánku</button>
+    </div>
+
+    <div class="plan">
+      <h3>Enterprise</h3>
+      <div class="price"><b>???</b></div>
+      <p class="note">Vlastné podmienky, dlhodobý kontrakt, prsteň v cene. SLA na celý život.</p>
+      <ul>
+        <li>Všetko z Pro</li>
+        <li>Neobmedzené večery</li>
+        <li>Spoločný kalendár</li>
+        <li>Raňajky na druhý deň v cene</li>
+        <li>Dedikovaný account manager (ja)</li>
+        <li>Migrácia dát do jednej domácnosti</li>
+      </ul>
+      <button class="btn btn-ghost" data-enterprise>Kontaktovať predaj</button>
+    </div>
+  </div>
+</section>
+
+<!-- STATUS / DOSTUPNOSŤ -->
+<section class="sec wrap" id="status">
+  <div class="sec-head">
+    <div class="eyebrow">Status</div>
+    <h2>Oznam o dostupnosti infraštruktúry</h2>
+    <p>Stav prostredia sledujeme nepretržite. Práve teraz máme dobré správy.</p>
+  </div>
+  <div class="status">
+    <div class="status-head">
+      <span class="pulse"></span>
+      <b>Región <code style="font-family:var(--mono);font-size:14px">eu-sk-rovinka-1</code> — plne dostupný</b>
+      <span class="stamp">aktualizované pred 2 min</span>
+    </div>
+    <div class="status-body">
+      <p>Majiteľ inštancie odchádza na celý týždeň, čím sa uvoľňuje <b style="color:var(--fg)">100 % kapacity
+         bytu v Rovinke</b>. V praxi to znamená, že tento večer nie je jednorazové nasadenie — počas celého
+         týždňa ho je možné spustiť opakovane, bez čakania vo fronte a bez limitu na počet requestov.</p>
+      <p style="margin-bottom:0">Prostredie je voľné už od nedele večera, takže <b style="color:var(--fg)">prespanie
+         je plne podporované</b> — bez nutnosti čokoľvek dopredu potvrdzovať. Rozhodnutie sa dá odložiť
+         na poslednú chvíľu.</p>
+      <div class="status-meta">
+        <div><span>Kapacita</span><b class="ok">100 %</b></div>
+        <div><span>Okno dostupnosti</span><b>celý týždeň</b></div>
+        <div><span>Limit nasadení</span><b class="ok">žiadny</b></div>
+        <div><span>Dohľad tretích strán</span><b>0</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec wrap" id="reviews">
+  <div class="sec-head">
+    <div class="eyebrow">Referencie</div>
+    <h2>Zákazníci hovoria jasne</h2>
+    <p>Overené recenzie od skutočných ľudí, ktorých som na to nijako nenahováral.</p>
+  </div>
+  <div class="quotes">
+    <div class="q">
+      <div class="stars">★★★★★</div>
+      <p>„Konečne niečo urobil poriadne. Kedy vás už uvidím oboch na obede?“</p>
+      <div class="who"><div class="av">👩</div><div><b>Mama</b><small>Investorka, seed round</small></div></div>
+    </div>
+    <div class="q">
+      <div class="stars">★★★★★</div>
+      <p>„Od prvého rande o nej neprestal rozprávať. Začínam žiarliť!“</p>
+      <div class="who"><div class="av">🧑</div><div><b>Dávid</b><small>Najlepší kamoš · beta tester</small></div></div>
+    </div>
+    <div class="q">
+      <div class="stars">★★★★★</div>
+      <p>„Ako jazykový model nemôžem chodiť na rande, ale toto vyzerá ako veľmi rozumný plán.“</p>
+      <div class="who"><div class="av">◼</div><div><b>ChatGPT</b><small>Technický konzultant</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec wrap" id="faq">
+  <div class="sec-head">
+    <div class="eyebrow">FAQ</div>
+    <h2>Časté otázky</h2>
+  </div>
+  <div class="faq">
+    <details open>
+      <summary>Je to naozaj zadarmo?</summary>
+      <p>Áno. Pre teba je a vždy bude celý produkt zadarmo. Monetizujeme inak — hlavne tým, že sa budeš celý večer smiať.</p>
+    </details>
+    <details>
+      <summary>Kam presne ideme?</summary>
+      <p>Táto informácia je klasifikovaná. Miesto je uložené v šifrovanom trezore a dešifruje sa až v okamihu,
+         keď pred ním budeš stáť. Ani podpora ti ho nepovie — skúšali sme to, nedá sa.</p>
+    </details>
+    <details>
+      <summary>A keby som sa opýtala veľmi milo?</summary>
+      <p>Náš bezpečnostný tím na to bol pripravený. Odpoveď je stále nie. Ale je to dobré miesto, sľubujem.</p>
+    </details>
+    <details>
+      <summary>Môžem kedykoľvek zrušiť predplatné?</summary>
+      <p>Technicky áno. Tlačidlo na to existuje. Je schované veľmi hlboko v nastaveniach a pri kliknutí sa spustí veľmi smutná animácia.</p>
+    </details>
+    <details>
+      <summary>Aké dáta zbierate?</summary>
+      <p>Len tie nevyhnutné: to, čo ti robí radosť.</p>
+    </details>
+    <details>
+      <summary>Čo ak niečo nefunguje?</summary>
+      <p>Napíš mi. Priemerná doba odpovede sú 4 minúty, ale ak je to naozaj dôležité, tak 40 sekúnd.</p>
+    </details>
+    <details>
+      <summary>Je možný downgrade na „len kamaráti“?</summary>
+      <p>Táto možnosť nie je v ponuke. Náš produktový tím ju jednohlasne zamietol.</p>
+    </details>
+    <details>
+      <summary>Kto stojí za týmto projektom?</summary>
+      <p>Jeden človek, ktorý mal namiesto písania tohto kódu robiť niečo úplne iné, a vôbec toho neľutuje.</p>
+    </details>
+  </div>
+</section>
+
+<!-- LEAKNUTÝ INTERNÝ DOKUMENT -->
+<section class="sec wrap" id="internal">
+  <div class="sec-head">
+    <div class="eyebrow">Interné</div>
+    <h2>Dokument, ktorý tu nemal byť</h2>
+    <p>Nasledujúci súbor sa do produkčného buildu dostal omylom. Necháme ho tak.</p>
+  </div>
+
+  <div class="leak">
+    <div class="leak-warn">⚠ Interný dokument · nemal byť nasadený do produkcie</div>
+    <div class="leak-meta">
+      Súbor: <b>/internal/notes/preco-prave-ona.md</b><br>
+      Commit: <b>a3f9c21</b> — „posledná úprava pred deployom"<br>
+      Autor: <b>tím Káčatko™</b> · Viditeľnosť: <b>private</b><br>
+      Stav: <b style="color:#fbbf24">omylom zahrnuté v produkčnom builde</b>
+    </div>
+
+    <div class="leak-body">
+      <p class="hi">Keď Oliver rozpráva o Veronike, nikdy nezačína tým, že je to jeho priateľka. Začína tým,
+        aký pocit v ňom vyvoláva.</p>
+
+      <p>Nebola to osoba, ktorú stretol a o týždeň s ňou začal chodiť. Páčila sa mu už dávno predtým.
+        Nebolo to zamilovanie na prvý pohľad. Skôr tiché presvedčenie, že práve ona je niekým výnimočným.</p>
+
+      <p>Obaja chodili na tú istú školu, ale osobne sa väčšinou len míňali. Na chodbách sa takmer
+        nerozprávali. To podstatné sa dialo v správach — občasných, krátkych, ktoré vtedy nevyzerali
+        na nič dôležité. Práve z nich sa neskôr stali tie momenty, ktoré si človek uvedomí až spätne.</p>
+
+      <p class="hi">A potom prišiel deň, keď mu došlo, že sa asi páči aj on jej. Nevedel s tým chvíľu nič
+        urobiť. Vyšiel von a od nervozity vyfajčil tri cigarety za sebou.</p>
+
+      <p>Keď sa napokon dali dokopy, nebral to ako ďalší vzťah. Mal pocit, že sa začína úplne nová kapitola života.</p>
+
+      <p>Oliver nikdy nerozprával hlavne o drahých darčekoch alebo veľkých romantických gestách.
+        Rozprával o drobnostiach.</p>
+
+      <p class="hi">Raz mu Veronika nechala lístoček za stieračom auta. Nie preto, že musela. Jednoducho chcela.
+        A práve takéto veci si pamätal najviac.</p>
+
+      <p>Spomínal na chvíle pri jazere. Nebolo na nich nič výnimočné z pohľadu niekoho cudzieho.
+        Dvaja mladí ľudia sediaci pri vode. Ale pre neho to boli okamihy pokoja. Na chvíľu prestal riešiť
+        klientov, školu, videá, termíny a všetko ostatné. Mohol byť jednoducho prítomný.</p>
+
+      <p>Keď sa blížil deň, keď mala prvýkrát prísť k nemu domov, venoval tomu oveľa viac energie,
+        než by väčšina ľudí čakala.</p>
+
+      <p>Premýšľal, čo jej navarí.</p>
+
+      <p>Vedel, že je vegetariánka. Vedel, že nemá rada huby. Chcel pripraviť niečo dobré, aby bolo vidieť,
+        že mu na tom záleží. Nešlo o jedlo samotné. Išlo o myšlienku za tým. Chcel vytvoriť miesto,
+        kde sa bude cítiť príjemne a bezpečne.</p>
+
+      <p>Po večeri mali pozerať film. Aj keď to zvonku vyzeralo ako obyčajný večer, pre Olivera to bol
+        jeden z tých momentov, na ktoré sa človek teší celé dni.</p>
+
+      <p>Postupne sa ich vzťah stával prirodzenejším.</p>
+
+      <p>Nemuseli stále niečo robiť. Stačilo byť spolu.</p>
+
+      <p>Prišiel okamih, ktorý si zapamätal veľmi presne.</p>
+
+      <div class="pullq">
+        <b>„Ľúbim ťa.“</b>
+        <small>Veronika bola tá, ktorá to povedala ako prvá.</small>
+      </div>
+
+      <p>Nečakal to. Nepredbiehal ju. Keď to povedala, odpovedal jej rovnako. Nebol to okamih, ktorý by vnímal
+        ako povinnosť alebo formalitu. Mal pocit, že tie slová prišli prirodzene, presne vtedy, keď mali.</p>
+
+      <p>Postupne si začal uvedomovať aj ďalšie veci.</p>
+
+      <p>Keď bol s ňou, spomalil. Človek, ktorý bol zvyknutý neustále pracovať, riešiť klientov, kamerovú
+        techniku, natáčania a nové projekty, zrazu objavil priestor, kde nemusel nič dokazovať.</p>
+
+      <p>Veronika poznala aj tú časť jeho života, ktorú väčšina ľudí nevidela.</p>
+
+      <p>Videla dni, keď bol vyčerpaný po natáčaní.<br>
+         Videla, ako rieši školu popri podnikaní.<br>
+         Videla, ako sa snaží budovať vlastnú budúcnosť namiesto klasickej práce.</p>
+
+      <p class="hi">A napriek tomu zostávala súčasťou jeho života.</p>
+
+      <p>Postupne si začal viac vážiť obyčajné chvíle.</p>
+
+      <p>Nie preto, že by sa dialo niečo dramatické. Ale preto, že si uvedomoval, že takéto dni
+        nie sú samozrejmosť.</p>
+
+      <p>Keď bola doma mimo mesta, niekedy premýšľal nad tým, kedy sa opäť uvidia. Tešil sa na každé stretnutie,
+        na spoločný deň alebo len na pár hodín spolu.</p>
+
+      <p>Postupne prešlo niekoľko mesiacov. Raz si uvedomil, že sú spolu už takmer päť mesiacov.</p>
+
+      <p>Keď o tom hovoril, neznelo to, akoby rátal dni. Skôr mal pocit, že ten čas ubehol neuveriteľne rýchlo.</p>
+
+      <p>Na ich vzťahu ho najviac nepriťahovali veľké romantické gestá. Boli to maličkosti.</p>
+
+      <ul class="littles">
+        <li>Lístok za stieračom.</li>
+        <li>Spoločný čas pri jazere.</li>
+        <li>Večer doma pri filme.</li>
+        <li>Obyčajné prechádzky.</li>
+        <li>Pocit, že sa môže na niekoho tešiť.</li>
+      </ul>
+
+      <p>A práve preto, keď Oliver rozpráva o Veronike, nerozpráva len o dievčati.</p>
+
+      <p class="hi">Rozpráva o období svojho života, v ktorom sa popri budovaní kariéry, dokončovaní školy
+        a hľadaní vlastnej cesty objavil človek, s ktorým začal spájať predstavu domova. Nebol to príbeh
+        postavený na veľkých filmových scénach. Bol postavený na desiatkach obyčajných momentov,
+        ktoré sa časom stali neobyčajne dôležitými.</p>
+    </div>
+
+    <div class="leak-foot">
+      // TODO: pred deployom odstrániť — @tím<br>
+      <s>// TODO: naozaj to odstrániť, myslíme to vážne</s><br>
+      // Oliver o tomto súbore nevie. Necháme to tak.
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final wrap" id="book">
+  <div class="final-box">
+    <div class="eyebrow">Začni ešte dnes</div>
+    <h2>Tak čo, <span class="grad" data-name>[MENO]</span>?</h2>
+    <p>Jedno kliknutie a máš prístup ku všetkým funkciám. Nastavenie trvá menej než sekundu.</p>
+    <div class="cta">
+      <button class="btn btn-primary btn-lg" data-accept>Áno, beriem to →</button>
+      <a class="btn btn-ghost btn-lg" href="#pricing">Porovnať plány</a>
+    </div>
+    <div><button class="decline" data-decline>Nie, ďakujem</button></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fcol" style="max-width:260px">
+        <a class="logo" href="#" style="margin-bottom:12px"><span class="mark">🦆</span> Káčatko<sup style="font-size:9px;opacity:.6">™</sup></a>
+        <p style="color:var(--fg-3);font-size:13.5px">Postavené s láskou, kofeínom a miernym stresom.</p>
+      </div>
+      <div class="fcol">
+        <h4>Produkt</h4>
+        <a href="#features">Funkcie</a><a href="#pricing">Cenník</a><a href="#status">Status</a><a href="#book">Rezervácia</a>
+      </div>
+      <div class="fcol">
+        <h4>Firma</h4>
+        <a href="#reviews">Referencie</a><a href="#faq">FAQ</a><a href="#book">Kariéra (1 voľné miesto)</a><a href="#book">Kontakt</a>
+      </div>
+      <div class="fcol">
+        <h4>Právne</h4>
+        <a href="#faq">Ochrana súkromia</a><a href="#faq">Podmienky používania</a><a href="#faq">Cookies (0 ks)</a><a href="#faq">SLA</a>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© <span data-year></span> Káčatko™. Všetky práva vyhradené. Žiadne skutočné práva neexistujú.</span>
+      <span>Status: <b style="color:var(--ok)">Všetky systémy funkčné</b></span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div class="check">✓</div>
+    <h3 id="modalTitle">Vitaj v Pro pláne</h3>
+    <p class="lead">Tvoja rezervácia je potvrdená. Nižšie nájdeš detaily onboardingu.</p>
+    <div class="receipt" id="receipt"></div>
+    <p class="count" id="countdown"></p>
+    <button class="btn btn-primary" style="width:100%" id="closeModal">Super, teším sa</button>
+  </div>
+</div>
+
+<canvas id="confetti"></canvas>
+
+<script>
+/* ══════════════════════════════════════════════════════════════
+   ⚙️  CONFIG — TU UPRAV VŠETKY REÁLNE ÚDAJE
+   ══════════════════════════════════════════════════════════════ */
+const CONFIG = {
+  name:      "Veronika",                 // oslovenie (finálne CTA)
+  fullName:  "Veronika Stará",           // celé meno (Pro plán)
+  dateISO:   "2026-07-26T20:00:00",      // dátum a čas rande (formát RRRR-MM-DDTHH:MM:SS)
+  dateLabel: "nedeľa 26. júla",          // ako sa dátum zobrazí
+  time:      "20:00",
+  place:     "UTAJENÉ",                  // miesto je tajomstvo — zobrazí sa rozmazané
+  dressCode: "pekne, ale nie prehnane",
+  duration:  "cca 4 hodiny (možné predĺženie)",
+  transport: "vyzdvihnem ťa o 19:40",    // ← uprav čas podľa seba
+  repeat:    "možné celý týždeň",        // Rovinka je voľná — večer sa dá zopakovať
+  sleepover: "voliteľné, kapacita je voľná",  // možnosť prespania v nedeľu
+  price:     "jedna dlllllllllllhá pusa",
+};
+/* ══════════════════════════════════════════════════════════════ */
+
+// vyplň meno všade, kde je [MENO]
+document.querySelectorAll("[data-name]").forEach(el => el.textContent = CONFIG.name);
+document.querySelectorAll("[data-fullname]").forEach(el => el.textContent = CONFIG.fullName);
+document.querySelector("[data-year]").textContent = new Date().getFullYear();
+
+// zostav "faktúru" v modáli
+document.getElementById("receipt").innerHTML = [
+  ["Plán",       "Pro — 1 miesto"],
+  ["Dátum",      CONFIG.dateLabel],
+  ["Čas",        CONFIG.time],
+  ["Miesto",     `<span class="redact" data-hint="Pekný pokus 🙂">${CONFIG.place}</span>`],
+  ["Dress code", CONFIG.dressCode],
+  ["Doprava",    CONFIG.transport],
+  ["Trvanie",    CONFIG.duration],
+  ["Opakovanie", CONFIG.repeat],
+  ["Prespanie",  CONFIG.sleepover],
+].map(([k,v]) => `<div class="row"><span>${k}</span><b>${v}</b></div>`).join("")
+ + `<div class="row"><span>Celkom k úhrade</span><b class="free">${CONFIG.price}</b></div>`;
+
+// tajné miesto — po kliknutí sa "odhalí" hláška namiesto reštaurácie
+document.querySelectorAll(".redact").forEach(el => {
+  el.addEventListener("click", () => {
+    if (el.classList.contains("busted")) return;
+    el.classList.add("busted");
+    const real = el.textContent;
+    el.textContent = el.dataset.hint;
+    setTimeout(() => { el.textContent = real; el.classList.remove("busted"); }, 2200);
+  });
+});
+
+/* ── modal ─────────────────────────────────────────────── */
+const overlay = document.getElementById("overlay");
+function openModal(){
+  overlay.classList.add("on");
+  document.body.style.overflow = "hidden";
+  fireConfetti();
+  tick();
+}
+function closeModal(){
+  overlay.classList.remove("on");
+  document.body.style.overflow = "";
+}
+document.querySelectorAll("[data-accept]").forEach(b => b.addEventListener("click", openModal));
+document.getElementById("closeModal").addEventListener("click", closeModal);
+overlay.addEventListener("click", e => { if(e.target === overlay) closeModal(); });
+document.addEventListener("keydown", e => { if(e.key === "Escape") closeModal(); });
+
+/* ── odpočet do rande ──────────────────────────────────── */
+const countEl = document.getElementById("countdown");
+let timer = null;
+function tick(){
+  clearInterval(timer);
+  const render = () => {
+    const diff = new Date(CONFIG.dateISO) - new Date();
+    if (diff <= 0){ countEl.innerHTML = "Onboarding práve prebieha."; return; }
+    const d = Math.floor(diff/864e5),
+          h = Math.floor(diff/36e5) % 24,
+          m = Math.floor(diff/6e4) % 60,
+          s = Math.floor(diff/1e3) % 60;
+    countEl.innerHTML = `Deployment o <b>${d}d ${h}h ${m}m ${s}s</b>`;
+  };
+  render();
+  timer = setInterval(render, 1000);
+}
+
+/* ── "Nie, ďakujem" — funkcia nie je v pláne ───────────── */
+const declineSteps = [
+  "Táto funkcia nie je dostupná vo vašom pláne.",
+  "Naozaj? Skúsme to ešte raz.",
+  "Náš tím tvoju požiadavku zamietol.",
+  "Chyba 418: Nemôžem ťa nechať to urobiť.",
+  "Dobre. Tlačidlo sa vzdáva. Skús to zelené →",
+];
+let declineIdx = 0;
+document.querySelector("[data-decline]").addEventListener("click", function(){
+  this.textContent = declineSteps[declineIdx];
+  declineIdx++;
+  if (declineIdx >= declineSteps.length){
+    this.disabled = true;
+    this.style.opacity = ".5";
+    this.style.cursor  = "not-allowed";
+  }
+});
+
+/* ── "Kontaktovať predaj" ──────────────────────────────── */
+document.querySelector("[data-enterprise]").addEventListener("click", function(){
+  this.textContent = "Predajný tím: „najprv to Pro, prosím ťa“";
+  setTimeout(() => { this.textContent = "Kontaktovať predaj"; }, 3200);
+});
+
+/* ── confetti ──────────────────────────────────────────── */
+const cv = document.getElementById("confetti"), ctx = cv.getContext("2d");
+const COLORS = ["#ff5d8f","#8b5cf6","#ff9d6c","#ffc75f","#f4f2f7"];
+let pieces = [], raf = null;
+
+function fireConfetti(){
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  cv.width  = innerWidth;
+  cv.height = innerHeight;
+  cv.classList.add("on");
+  pieces = Array.from({length:160}, () => ({
+    x: innerWidth/2 + (Math.random()-.5)*260,
+    y: innerHeight/2 - 60 + (Math.random()-.5)*120,
+    vx:(Math.random()-.5)*11,
+    vy: Math.random()*-13 - 3,
+    w: 6 + Math.random()*7,
+    h: 4 + Math.random()*6,
+    rot: Math.random()*Math.PI,
+    vr:(Math.random()-.5)*.3,
+    c: COLORS[(Math.random()*COLORS.length)|0],
+  }));
+  cancelAnimationFrame(raf);
+  loop();
+}
+
+function loop(){
+  ctx.clearRect(0,0,cv.width,cv.height);
+  let alive = 0;
+  for (const p of pieces){
+    p.vy += .32; p.vx *= .994;
+    p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+    if (p.y < cv.height + 60) alive++;
+    ctx.save();
+    ctx.translate(p.x, p.y);
+    ctx.rotate(p.rot);
+    ctx.fillStyle = p.c;
+    ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+    ctx.restore();
+  }
+  if (alive) raf = requestAnimationFrame(loop);
+  else { ctx.clearRect(0,0,cv.width,cv.height); cv.classList.remove("on"); }
+}
+addEventListener("resize", () => { cv.width = innerWidth; cv.height = innerHeight; });
+</script>
+</body>
+</html>
